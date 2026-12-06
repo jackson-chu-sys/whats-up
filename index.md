@@ -17,9 +17,9 @@ title: what's Up!
 
 ## 最新一期
 
-**🟣 Vol.26**｜2026.11.23–11.29
+**🟣 Vol.27**｜2026.11.30–12.06
 
-[🇨🇳 中文阅读](/whats-up/zh/2026-11-30-vol26.html) · [🇺🇸 English](/whats-up/en/2026-11-30-vol26.html)
+[🇨🇳 中文阅读](/whats-up/zh/2026-12-07-vol27.html) · [🇺🇸 English](/whats-up/en/2026-12-07-vol27.html)
 
 ---
 
@@ -27,6 +27,7 @@ title: what's Up!
 
 | 期数 | 日期 | 中文 | English |
 |------|------|------|---------|
+| Vol.27 | 2026-W49 (11.30–12.06) | [中文](/whats-up/zh/2026-12-07-vol27.html) | [English](/whats-up/en/2026-12-07-vol27.html) |
 | Vol.26 | 2026-W48 (11.23–11.29) | [中文](/whats-up/zh/2026-11-30-vol26.html) | [English](/whats-up/en/2026-11-30-vol26.html) |
 | Vol.25 | 2026-W47 (11.16–11.22) | [中文](/whats-up/zh/2026-11-23-vol25.html) | [English](/whats-up/en/2026-11-23-vol25.html) |
 | Vol.24 | 2026-W46 (11.09–11.15) | [中文](/whats-up/zh/2026-11-16-vol24.html) | [English](/whats-up/en/2026-11-16-vol24.html) |
