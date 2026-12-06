@@ -12,7 +12,7 @@
 
 12 月 5 日，"Fort Hood"与"Nidal Hasan"双双冲上 X 美区热榜（峰值约 11.8 万、10.5 万条讨论）。当天 13 时 17 分，2009 年在福顿堡射杀 13 人、伤 32 人的前陆军精神科少校哈桑，在案发基地被行刑队枪决——美军 1961 年以来首次执行死刑、二战后首次动用行刑队，约 70 人目击。程序一波三折：法官 11 月 30 日临时叫停，上诉法院推翻，最高法院两度拒绝暂缓。争议不在"该不该死"而在方式：防长赫格塞斯曾计划直播、被特朗普否决，又被曝要求士兵多角度录影备用。哈桑的律师抨击这是"野蛮且政治化的表演"。
 
-- 来源：[X 美区趋势](https://trends24.in/united-states/) · [Politico：行刑队处决](https://politico.com/news/2026-12-05/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people-01194929) · [卫报：谴责](https://theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions)
+- 来源：[X 美区趋势](https://trends24.in/united-states/) · [Politico：行刑队处决](https://politico.com/news/2026/12/05/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people-01194929) · [卫报：谴责](https://theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions)
 
 ### 2️⃣ [Reddit] 俾路支武装袭击 Reko Diq 铜金矿：950 人获救，外籍人质未脱险
 
@@ -20,11 +20,11 @@
 
 - 来源：[r/worldnews 热帖](https://www.reddit.com/r/worldnews/comments/1yd4fw6/foreigners_among_hostages_taken_in_attack_on/) · [Daily Jang：5死14伤](https://jang.com.pk/en/77349-at-least-5-killed-as-fighters-take-hostages-at-pakistani-copper-gold-mine-rescue-underway-news) · [The News：行动](https://www.thenews.pk/story/1452585-militants-storm-reko-diq-mining-camp-in-balochistan-take-foreign-nationals-hostage)
 
-### 3️⃣ [小红书] 国考"反套路"第一年：371.8 万人过审，98:1 创纪录
+### 3️⃣ [小红书] 国考过审七年来首降：345 万人争 3.57 万岗，“图形推理史上最难”刷屏
 
-12 月 3 日，"国考难度陡增考生压力引关注"进入小红书热榜第 6 位（热度两千万级）。11 月 30 日，2026 年度国考笔试在全国 250 个城市、近 11 万考场举行，283.1 万人实际参考，参考率 87.4%。国家公务员局数据：过审 371.8 万人、与录用计划之比约 98:1，报名与竞争双双创新高；最热岗是瑞丽遣返中心一级警长，6470 人争 1 个名额。刷屏的是考题本身：行测"专挑老套路绕开走"，背熟的秒杀模板大面积失效。今年也是报考年龄放宽到 38 岁后的首考，"大龄上岸"话题同步升温。
+11 月 29 日，2027 年度国考笔试举行，“2027国考公共科目笔试今日举行”进入小红书热榜前十，“国考难度陡增”话题热度约 2050 万。国家公务员局数据：网上报名 393.5 万人、345 万人过审，较上年度减少 26.8 万、降 7.2%，为七年来首次下降；招录计划 3.57 万人，竞争比近 97:1。刷屏的是考题本身：图形推理被称“史上最难”；21 世纪经济报道分析，行测正出现结构性变化，靠“秒杀模板”的老套路大面积失效。38 岁年龄上限（去年自 1994 年以来首次放宽）延续，“大龄考生”仍是焦点。
 
-- 来源：[小红书热榜存档](https://dataxapi.com/zh/tools/hot-search/xiaohongshu/2026-12-05.md) · [澎湃：年龄放宽后首考](https://thepaper.cn/newsDetail_forward_32073001) · [中华网：反套路](https://news.china.com/socialgd/10000169/20261130/49918874.html)
+- 来源：[小红书热榜存档](https://okdata.online/zh/tools/hot-search/xiaohongshu/2026-12-03) · [中国青年报：升与降](http://zqb.cyol.com/pc/content/202611/30/content_433599.html) · [21财经：史上最难](https://www.21jingji.com/article/20261130/herald/cc4d02750978822ea5a42092c8526e77.html)
 
 ### 4️⃣ [微博] 沈海高速隧道大火 26 死：遇难者全在一辆大巴，司机先逃了
 
@@ -36,7 +36,7 @@
 
 12 月 6 日，"kyle whittingham"进入 Google Trends 美区日榜头部（约万次搜索）。当天密歇根大学官宣：执教仅一年的主帅惠廷汉姆下课。这位 67 岁、在犹他带队 21 年、177 胜 88 负的名帅，去年 12 月被请来收拾 Moore 丑闻后的烂摊子，结果 6 胜 6 负、进攻效率全国 135/138，11 月 28 日客场 0-45 被俄亥俄州立血洗，创该对抗赛史上最惨分差。代价明码标价：5 年 4100 万美元合同，1 月 1 日前解雇需赔约 2500 万美元，还不算教练组重组。大学体育的"名帅保险单"，第一次贵得这么彻底。
 
-- 来源：[Google Trends 美区](https://trends.google.com/trending/rss?geo=US) · [ESPN：一季下课](https://cdn.espn.com/college-football/story/_/id/50702118/sources-michigan-fires-kyle-whittingham-one-season) · [USA Today：赌注失败](https://usatoday.com/story/sports/ncaaf/2026-12-06/kyle-whittingham-fired-michigan-football-after-one-season/93087720007)
+- 来源：[Google Trends 美区](https://trends.google.com/trending/rss?geo=US) · [ESPN：一季下课](https://cdn.espn.com/college-football/story/_/id/50702118/sources-michigan-fires-kyle-whittingham-one-season) · [USA Today：赌注失败](https://eu.usatoday.com/story/sports/ncaaf/2026/12/06/kyle-whittingham-fired-michigan-football-after-one-season/93087720007/)
 
 ---
 
@@ -46,7 +46,7 @@
 
 12 月 4 日，《华尔街日报》报道 OpenAI 11 月底年化收入约 500 亿美元、与两个月前基本持平，较内部四季度目标低近 20%；GPT-6.2 发布后销售疲软，融资目标也从 300 亿下调至最高 200 亿美元（估值 1.25 万亿）。纳指期货盘前跌超 2%，收盘纳指综指 -2.37% 报 24186.78，标普 -1.47% 报 7297.07，英伟达 -7.81%，博通 -7.9%、AMD -8%、CoreWeave -12.23%。耐人寻味的是：此前四天黄仁勋国会听证几乎没让大盘动过。一周真正的风险问题始终是那句——投进 AI 的钱，什么时候回来。
 
-- 来源：[CNBC：低于内部目标](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) · [CNBC：收盘](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) · [Fortune：分析](https://fortune.com/2026-12-04/openai-revenue-stagnates-report-gpt-6-2-model)
+- 来源：[CNBC：低于内部目标](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) · [CNBC：收盘](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) · [Fortune：分析](https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model)
 
 ### ▶ 非农意外负增长、失业率却降到 4.0%：12 月加息概率仍近 94%
 
@@ -68,7 +68,7 @@
 
 12 月 4 日，欧盟、北约、乌克兰与美方特使威特科夫、库什纳及欧空军司令格林克维奇举行线上和平安保协调会，德法意波英五国国安顾问亦分别与美方会谈。会后联合声明措辞罕见："完全对齐、完全准备好"与俄展开特使级谈判，并呼吁俄方"尽快定日期、认真参与"。现实却冷得多：11 月 10-11 日阿布扎比轮次无突破；12 月 3 日多名参议员要求白宫撤换威特科夫（库恩斯：他们"没有计划"）；俄军过去一周每日空袭基辅。下一轮多边谈判日期，至今没定。
 
-- 来源：[欧盟理事会：声明](https://www.consilium.europa.eu/en/press/press-releases/2026-12-04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/) · [Kyiv Independent](https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/) · [Politico](https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/)
+- 来源：[欧盟理事会：声明（来源待核）](https://www.consilium.europa.eu/en/press/press-releases/2026-12-04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/) · [Kyiv Independent](https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/) · [Politico](https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/)
 
 ### ▶ 霍尔木兹仍关闭：伊朗摆出谈判姿态，革命卫队喊"击沉美舰"
 
@@ -138,9 +138,9 @@
 
 ### ▶ 油价不打了：布伦特周跌 4%，市场开始为"2027 过剩"定价
 
-12 月 4 日，布伦特结算 91.63 美元/桶（-1.4%），两日累跌近 5.5%、全周约 -4%；WTI 报 83.15 美元、周线几乎持平。压垮地缘溢价的是库存与流量：美国原油库存续增 330 万桶至 4.222 亿桶、连续第四周远超预期累库，产量维持历史峰值；Kpler 数据显示中东油气出口已恢复到战前 81%，霍尔木兹 11 月流量也回到约 80%。SEB 首席大宗分析师定调："焦点已从中东危机转向 2027 年的供应过剩。"被忽略的变量还有以色列大选内塔尼亚胡阵营失利，中间派政府预期让盘面提前计入"中东缓和"。战争还没结束，期货盘面已先一步撤军。
+12 月 4 日，布伦特结算 91.63 美元/桶（-1.4%），两日累跌近 5.5%、全周约 -4%；WTI 报 83.15 美元、周线几乎持平。压垮地缘溢价的是库存与流量：美国原油库存续增 330 万桶至 4.222 亿桶、连续第四周远超预期累库，产量维持历史峰值；Kpler 数据显示中东油气出口已恢复到战前 81%，霍尔木兹 11 月流量也回到约 80%。SEB 首席大宗分析师定调："焦点已从中东危机转向 2027 年的供应过剩。"被忽略的变量还有以色列大选：中间派政府预期让盘面提前计入“中东缓和”。战争还没结束，期货盘面已先一步撤军。
 
-- 来源：[QNC：周线收跌](https://qncnews.com/2026-12-05/oil-ends-week-lower-as-brent-settles-at-91-63-dollars-and-wti-at-83-15/) · [Finance News：分析](https://en.fnnews.com/news/202612050641263745) · [EnergyReader：库存](https://energyreader.io/brief/20888)
+- 来源：[QNC：周线收跌（来源待核）](https://qncnews.com/2026-12-05/oil-ends-week-lower-as-brent-settles-at-91-63-dollars-and-wti-at-83-15/) · [Finance News：分析](https://en.fnnews.com/news/202612050641263745) · [EnergyReader：库存](https://energyreader.io/brief/20888)
 
 ### ▶ 2060 净零 vs 274GW 煤电：中国半年新增 30GW，每退役 1 座就建 10 座
 
@@ -156,7 +156,7 @@ Global Energy Monitor 与 CREA 数据撕开绿色叙事的另一面：2026 上�
 
 12 月 4 日晚，"小林制药毒保健品已致数百人死亡"冲上微博热搜。触发点是大阪大学团队的新追踪研究：2024 年 3 月这起红曲保健品致肾损伤事件中，出现肾小球滤过率下降的服用者里，仅约三成在一年半后基本恢复，预计后续难有显著改善。日本官方统计截至 2024 年 9 月已有 391 人死亡；公司自报截至 2026 年 11 月 29 日就医超 3400 人，认定赔偿对象仅 520 人。病因是原料中检出的青霉毒素"软毛青霉酸"。对中国的现实讽刺是：涉事产品未在中国大陆正规上市，代购者连赔偿名单都进不去——没有进口记录，就没有受害者身份。
 
-- 来源：[每经：登顶热搜](https://nbd.com.cn/articles/2026-12-04/4668878.html) · [澎湃：梳理](https://thepaper.cn/newsDetail_forward_34633295) · [新浪：七成未恢复](https://finance.sina.com.cn/roll/2026-12-05/doc-inkazwcm1753283.shtml)
+- 来源：[每经：登顶热搜](https://www.nbd.com.cn/articles/2026-12-04/4668878.html) · [澎湃：梳理](https://thepaper.cn/newsDetail_forward_34633295) · [新浪：七成未恢复](https://finance.sina.com.cn/roll/2026-12-05/doc-inkazwcm1753283.shtml)
 
 ### ▶ 新冠新变异株"Perijove"蔓延 18 国：WHO 定级"风险低、把握也低"
 
@@ -168,7 +168,7 @@ WHO 于 11 月 19 日将新冠新谱系 PJ.2.1（昵称"Perijove"）列为"监�
 
 12 月 2 日，HHS 与 USDA 发布联邦史上第一版超加工食品（UPF）研究定义——肯尼迪 MAHA 议程里最争议的一块拼图落地第一步。判定走"配料表路线"：含认证合成色素（如 Red 40）或代糖之一即算 UPF；含化学防腐剂或调甜、调味、调质地的功能性添加剂也算，除非属婴儿配方、特医食品、符合 FDA"健康"标准或单一成分全食物。覆盖美国食物供应约 60%。两条免责声明同样重要：被定义不等于有害；定义未定稿，各州现在不得拿它立法。同场还公布学校供餐改革拟议规则，30 天征求意见期内产业与公卫的攻防才刚开始。
 
-- 来源：[USDA：联合发布](https://www.usda.gov/about-usda/news/press-releases/2026-12-02/usda-hhs-advance-president-trumps-maha-agenda-proposed-school-lunch-reforms-and-draft-definition) · [Covington：解读](https://www.cov.com/en/news-and-insights/insights/2026/12/hhs-and-usda-propose-federal-research-definition-of-ultra-processed-food) · [纽约时报：定义](http://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html)
+- 来源：[USDA：联合发布](https://www.usda.gov/about-usda/news/press-releases/2026/12/02/usda-hhs-advance-president-trumps-maha-agenda-proposed-school-lunch-reforms-and-draft-definition) · [Covington：解读](https://www.cov.com/en/news-and-insights/insights/2026/12/hhs-and-usda-propose-federal-research-definition-of-ultra-processed-food) · [纽约时报：定义](http://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html)
 
 ---
 
