@@ -41,3 +41,7 @@ excerpt: "CityShade 白皮书：面对城市热穹顶这一被低估的气候威
 The urban heat dome is a seriously underestimated city-scale climate threat. CityShade proposes a new infrastructure paradigm: intercept the solar radiation that would otherwise heat the city, and convert it into electricity — blocking heat gain, generating power, delivering a net-negative thermal effect with positive economics.
 
 - [Read in Chinese](/whats-up/CityShade/whitepaper-zh.html) · [Read in English](/whats-up/CityShade/whitepaper-en.html)
+
+---
+
+*CityShade 是同一作者的研究型长文。另一份同形态作品：[The Five Faces of Finesse — 五位 CEO 的沟通与谈判策略分析（$3）](https://jacksonchu.gumroad.com/l/art-to-talk-en?utm_source=whatsup-site&utm_medium=cityshade_page&utm_campaign=art-to-talk)。*
