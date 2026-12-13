@@ -20,11 +20,11 @@
 
 - 来源：[r/worldnews 日榜](https://www.reddit.com/r/news+worldnews/top/?t=day) · [Politico：泽连斯基发声](https://politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/) · [卫报：通话细节](https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia)（来源待核）
 
-### 3️⃣ [微博] 塞尔维亚军工厂大爆炸：11 死 1772 伤，3 公里外窗玻璃全碎
+### 3️⃣ [微博] 塞尔维亚军工厂大爆炸：13 死 1772 伤，3 公里外窗玻璃全碎
 
-12 月 12 日凌晨，贝尔格莱德西南郊区巴里奇的普尔瓦伊斯克拉军工企业炸药干燥设施发生剧烈爆炸，"塞尔维亚爆炸已超1000人受伤"当日登上微博热搜第 5（热度约 63.1 万）。看守总理马楚特通报：11 人死亡、1772 人就医（含一名消防员），政府宣布 12 月 13—15 日全国哀悼，奥布雷诺瓦茨与丘卡里察两区进入紧急状态。厂区几近夷平、周边断电停水，邻近两家中资企业 20 余名员工受伤（无生命危险）。看守防长称"不排除蓄意破坏"。这家建于 1938 年的工厂是塞尔维亚国防工业的基石，事故重创其炸药与弹药产能。
+12 月 12 日凌晨约 3 时 40 分，贝尔格莱德西南郊区巴里奇的普尔瓦伊斯克拉军工企业炸药干燥设施发生剧烈爆炸并引发连锁反应，当地地震台记录到 2.8 级震动，"塞尔维亚爆炸已超1000人受伤"当日登上微博热搜第 5（热度约 63.1 万）。看守总理马楚特 12 日通报 11 人死亡、1772 人就医，13 日搜救再起出两具遗体，死亡升至至少 13 人；政府宣布 12 月 13—15 日全国哀悼，奥布雷诺瓦茨与丘卡里察两区进入紧急状态。厂区几近夷平、周边断电停水约 95% 居民撤离，邻近两家中资企业 20 余名员工受伤（无生命危险）。防长加希奇称不排除"蓄意破坏"。这家建于 1938 年的工厂是塞尔维亚弹药工业的关键供应商，事故重创其炸药与弹药产能。
 
-- 来源：[微博热搜 12-12](https://getanydata.com/zh/tools/hot-search/weibo/2026-12-12) · [央广：11死1772伤](https://news.cnr.cn/sq/20261213/t20261213_527901983.shtml) · [光明网：哀悼三日](https://m.gmw.cn/2026-12/13/content_1304594454.htm)
+- 来源：[微博热搜 12-12](https://getanydata.com/zh/tools/hot-search/weibo/2026-12-12) · [CBS：13死1700余伤](https://www.cbsnews.com/news/serbia-explosives-factory-explosion) · [央广：11死1772伤](https://news.cnr.cn/sq/20261213/t20261213_527901983.shtml) · [光明网：哀悼三日](https://m.gmw.cn/2026-12/13/content_1304594454.htm)
 
 ### 4️⃣ [小红书] TGA 官宣之夜：《双人成行》续作冲上小红书榜首
 
@@ -34,7 +34,7 @@
 
 ### 5️⃣ [Google Trends] "普京对北约的目标"冲上热搜：四小时发布会只给了威胁
 
-12 月 10—13 日，"putin goals for nato" 进入 Google Trends 美区日榜（约 500+ 次搜索）。普京年度记者会近 5 小时：宣称俄军掌握"战略主动权"、"必然"攻下顿涅茨克剩余地区，"等我们解放这些地区，再谈要达成什么协议"；同时以伪造的马克龙—伯纳姆通话记录为由威胁英法，声称俄战术核弹头威力"美国炸弹的 40 倍"。北约秘书长吕特同日回应得更直白：谈判"卡住了"，因为俄方要求把北约回退到 1997 年前边界，且"不接电话"；他还首次给出"约 70 万俄军死亡"的估计。
+12 月 10—13 日，"putin goals for nato" 进入 Google Trends 美区日榜（约 500+ 次搜索）。普京 12 月 10 日的年度"直接连线＋记者会"四小时、答 79 问：宣称俄军掌握"战略主动权"、年内新占约 8100 平方公里，"必然"完全解放顿涅茨克，"等我们解放这些地区，再谈要达成什么协议"；同时以伪造的马克龙—伯纳姆通话记录为由威胁英法，声称俄战术核弹头威力"美国炸弹的 40 倍"。北约秘书长吕特 12 月 7 日在布鲁塞尔说得更直白：谈判"卡住了"，因为俄方要求把北约回退到 1997 年前状态、"不接电话"；他还给出"约 70 万俄军死亡"这一官方最高估计。
 
 - 来源：[Google Trends 美区](https://trends.google.com/trending/rss?geo=US) · [Kyodo/CBC：普京讲话](https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493) · [Politico：吕特谈僵局](https://www.politico.eu/article/ukraine-peace-talks-stuck-due-russia-nato-rutte-says/) · [基辅独立报](https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/)
 
@@ -44,7 +44,7 @@
 
 ### ▶ 美联储年内二次加息至 4.00–4.25%：全票通过，还预告 2027 再加两次
 
-12 月 9 日，FOMC 以 12 比 0 决定加息 25 个基点至 4%–4.25%，声明称"经济活动强劲扩张、通胀仍偏高"。点阵图更硬：2027 年中位数利率升至 4.6%，9 名委员预计再加两次、8 名预计三次，仅一人写降息。主席沃什称"需要进一步行动"、否认美联储落后于曲线，也未能消解白宫持续施压降息的公开冲突。数据同样偏热：11 月 CPI 同比 3.7%，核心 CPI 2.9% 创六个月新高，住房分项环比再涨 0.4%。市场此前定价的是"结束紧缩"，美联储给的是"紧缩未完"。
+12 月 9 日，FOMC 以 12 比 0 决定加息 25 个基点至 4%–4.25%，声明称"经济活动强劲扩张、通胀仍偏高"。点阵图更硬：2027 年中位数利率升至 4.6%，9 名委员预计再加两次、8 名预计三次，仅一人写降息。主席沃什称"需要进一步行动"、否认美联储落后于曲线，也未能消解白宫持续施压降息的公开冲突。数据同样偏热：12 月 10 日公布的 11 月 CPI 环比 -0.1%（6 月以来首次转负），同比仍涨 3.7%，核心 CPI 同比 2.9%。市场此前定价的是"结束紧缩"，美联储给的是"紧缩未完"。
 
 - 来源：[美联储声明](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [CNBC：加息与预告](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html) · [JPM：决议解读](https://www.jpmorgan.com/insights/markets-and-economy/economy/december-2026-federal-reserve-raises-rates-25-basis-points)
 
@@ -162,7 +162,7 @@
 
 12 月 10—11 日，FDA 密集放行三项。礼来口服小分子 GLP-1 受体激动剂 orforglipron（商品名 Foundayo）获批用于成人 2 型糖尿病，ACHIEVE 项目在 6000 余名患者中头对头击败口服司美格鲁肽与达格列净，A1C 与体重下降均占优（此前已获批减重适应症）。同日，强生 BCMA×CD3 双抗 teclistamab（Tecvayli）与 GPRC5D 双抗 talquetamab（Talvey）各获新适应症/常规批准，把 T 细胞双抗从末线推到仅一线治疗后的多发性骨髓瘤患者。
 
-- 来源：[FDA：口服GLP-1]](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus) · [FDA：骨髓瘤获批](https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications) · [礼来公告](https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill)
+- 来源：[FDA：口服GLP-1](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus) · [FDA：骨髓瘤获批](https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications) · [礼来公告](https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill)
 
 ### ▶ 国产 B7-H3 ADC 登上《柳叶刀》：复发小细胞肺癌中位生存 18.5 个月
 
