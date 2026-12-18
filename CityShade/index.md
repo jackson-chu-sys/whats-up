@@ -44,4 +44,4 @@ The urban heat dome is a seriously underestimated city-scale climate threat. Cit
 
 ---
 
-*CityShade 是同一作者的研究型长文。另一份同形态作品：[The Five Faces of Finesse — 五位 CEO 的沟通与谈判策略分析（$3）](https://jacksonchu.gumroad.com/l/art-to-talk-en?utm_source=whatsup-site&utm_medium=cityshade_page&utm_campaign=art-to-talk)。*
+*CityShade 是同一作者的研究型长文。另一份同形态作品：<a href="https://jacksonchu.gumroad.com/l/art-to-talk-en?utm_source=whatsup-site&utm_medium=cityshade_page&utm_campaign=art-to-talk" data-goatcounter-click="gumroad-arttotalk-cityshade">The Five Faces of Finesse — 五位 CEO 的沟通与谈判策略分析（$3）</a>。*
