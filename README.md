@@ -3,7 +3,7 @@
 > 每周一早上，用七分钟看懂过去七天世界发生了什么。
 > A bilingual (Chinese / English) digest of the past seven days, published every Monday.
 
-**🌐 Read it**: [jackson-chu-sys.github.io/whats-up](https://jackson-chu-sys.github.io/whats-up) · **Archive**: 27 issues, latest Vol.28
+**🌐 Read it**: [jackson-chu-sys.github.io/whats-up](https://jackson-chu-sys.github.io/whats-up) · **Archive**: 28 issues, latest Vol.29
 
 What this is: **23 items per issue across 7 desks** — trending social topics, finance & macro,
 international politics, AI, tech industry, environment & energy, health. Every item carries
@@ -63,6 +63,7 @@ Editorial rules that the pipeline enforces by itself:
 
 | Vol. | Published | Coverage | 中文 | English |
 |------|-----------|----------|------|---------|
+| Vol.29 | 2026-12-21 | 2026.12.14–12.20 | [中文](https://jackson-chu-sys.github.io/whats-up/zh/2026-12-21-vol29.html) | [EN](https://jackson-chu-sys.github.io/whats-up/en/2026-12-21-vol29.html) |
 | Vol.28 | 2026-12-14 | 2026.12.07–12.13 | [中文](https://jackson-chu-sys.github.io/whats-up/zh/2026-12-14-vol28.html) | [EN](https://jackson-chu-sys.github.io/whats-up/en/2026-12-14-vol28.html) |
 | Vol.27 | 2026-12-07 | 2026.11.30–12.06 | [中文](https://jackson-chu-sys.github.io/whats-up/zh/2026-12-07-vol27.html) | [EN](https://jackson-chu-sys.github.io/whats-up/en/2026-12-07-vol27.html) |
 | Vol.26 | 2026-11-30 | 2026.11.23–11.29 | [中文](https://jackson-chu-sys.github.io/whats-up/zh/2026-11-30-vol26.html) | [EN](https://jackson-chu-sys.github.io/whats-up/en/2026-11-30-vol26.html) |
