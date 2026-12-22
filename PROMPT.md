@@ -32,7 +32,7 @@
 
 - **长度**: 100-250 字，有实质内容，不水字数（2026-09-28 神朱收紧，Vol.18 起适用；旧期 150-400）
 - **结构**: 小标题 → 正文（事实+分析+影响） → 来源链接
-- **图片**: 每个版块至少一张配图，来源优先用 Unsplash 或文章中提取的原图
+- **图片**: 每个版块一张配图（中英发布页都要有），按本期内容 AI 生成，见「配图规范」（2026-12-22 起，旧 Unsplash/文章原图方案作废）
 - **源链接**: 每条至少 2-3 个真实可访问的 URL，来自知名媒体/机构
 
 ## 模板
@@ -164,7 +164,7 @@
 
 1. 确定期数（Week 编号 + Vol 编号）
 2. **先拉平台热榜**（X/Reddit/小红书/微博/Google Trends，见「平台热榜来源」）凑齐时事热点 5 条；再搜索真实新闻源，生成中文初稿（时事热点 5 条 + 其余 6 板块 × 3 条 = 23条）
-3. **下载全部 7 张配图**到 `assets/images/YYYY-WNN/`（Unsplash，统一 `?w=800`）
+3. **生成全部 7 张配图**到 `assets/images/YYYY-WNN/`（`scripts/fetch-images-ai.py YYYY-WNN`，见「配图规范」；收工前跑 `scripts/image-dupes.py --week YYYY-WNN` 验无跨期重复）
 4. 保存 → `issues/YYYY-WNN/index.cn.md`
 5. **更新索引页** → `index.md` + `zh/index.md`（最新期+往期表）
 6. **Git 提交并推送**（最多重试 3 次）
@@ -186,17 +186,31 @@
 7. **小红书分发**: 复制 `social-xiaohongshu.txt` 内容手动发布
 8. **LinkedIn 分发**: 复制 `social-linkedin.txt` 内容手动发布
 
-### 配图文件名规范（7张，必须全部下载）
+### 配图规范（7张/期，2026-12-22 改为 AI 生成，旧 Unsplash/Openverse 方案作废）
 
-| 板块 | 文件名 | Unsplash 搜索关键词 |
+**唯一入口**：`cd /mnt/projects/whats-up && python3 scripts/fetch-images-ai.py YYYY-WNN`
+（读本期 `issues/YYYY-WNN/index.cn.md` 各版块标题 → 让模型出「本期专属画面」→ 百炼 `wan2.7-image` 出图 →
+缩放 1200px JPEG 落库 + 写 `CREDITS.md`；约 0.2 元/张，7 张 ≈ 1.4 元）。
+被内容审核拦下（DataInspectionFailed，政治/灾难新闻常见）时脚本会自动退回版块母题重试；缺图兜底顺序：`scripts/fetch-images-openverse.py YYYY-WNN --force --only <缺的>` → `fetch-images-commons.py`。
+
+| 板块 | 文件名 | 画面主题（AI 提示词由本期条目自动生成，母题见脚本 SECTIONS） |
 |------|--------|-------------------|
-| 🔥 时事热点 | trending-news.jpg | "news trending social media" |
-| 🏦 金融宏观 | finance-markets.jpg | "stock market trading floor" |
-| 🌐 国际政治 | geopolitics.jpg | "diplomacy summit" |
-| 🤖 人工智能 | ai-school.jpg | "AI education classroom" |
-| 💻 科技产业 | tech-industry.jpg | "silicon valley tech" |
-| 🌱 环境能源 | environment-energy.jpg | "renewable energy wind" |
-| 🏥 医疗健康 | health-medical.jpg | "medical research laboratory" |
+| 🔥 时事热点 | trending-news.jpg | 社媒热榜：手机瀑布流、话题气泡、上升曲线 |
+| 🏦 金融宏观 | finance-markets.jpg | 交易大厅屏幕墙、K线、央行大楼 |
+| 🌐 国际政治 | geopolitics.jpg | 国旗会议厅、圆桌谈判、议会穹顶 |
+| 🤖 人工智能 | ai-school.jpg | 机械臂/神经网络节点、晶圆、对话气泡 |
+| 💻 科技产业 | tech-industry.jpg | 无尘车间、服务器机架、开发者多屏 |
+| 🌱 环境能源 | environment-energy.jpg | 风机、光伏矩阵、输电塔与储能 |
+| 🏥 医疗健康 | health-medical.jpg | 显微镜移液枪、疫苗瓶、影像设备 |
+
+⛔ **三条硬规矩（2026-12-22 事故后立，Vol.13–29 的 7 张图曾连续十几期完全相同）**：
+1. **禁止从往期目录复制图片**（旧夜班 prompt 里"保底可从往期复制"已删除，任何环节都不得恢复）。
+2. 出图/收工前必须跑 `python3 scripts/image-dupes.py --week YYYY-WNN`，**非 0 退出即本期有图与往期撞车；按它点名的文件 `fetch-images-ai.py YYYY-WNN --force --only <名>` 重画那几张**（`--rebuild` 重建台账，`--recent N` 看全史重复）。
+3. 图片一律 `![配图](https://jackson-chu-sys.github.io/whats-up/assets/images/YYYY-WNN/<file>.jpg)`，
+   插在版块标题下方空行处，**中文版发布页与英文版发布页都要有**（Vol.13–28 中文版漏图，已用
+   `scripts/insert-section-images.py YYYY-WNN --apply` 补回，新期刊段二照此执行）。
+- 画面里不得出现文字/字母/数字/logo/品牌/可辨认真人面孔（脚本已写进提示词与 negative-prompt）；
+  **数据类图（坐标轴、年份、数值）禁用生图模型**，仍走 matplotlib/SVG。
 
 ## 技术规范
 
