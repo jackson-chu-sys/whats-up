@@ -89,6 +89,11 @@
   "kind": "legacy",
   "week": "2026-W37"
  },
+ "1e9954a6480c04e8e6e9834e784d7a93": {
+  "file": "finance-markets",
+  "kind": "legacy",
+  "week": "2026-W52"
+ },
  "20fb19e046408b5d2ae3e9d2d32f4669": {
   "file": "geopolitics",
   "kind": "legacy",
@@ -114,6 +119,11 @@
   "kind": "legacy",
   "week": "2026-W44"
  },
+ "2cf4b04daa9b772d0c236cec76b60353": {
+  "file": "environment-energy",
+  "kind": "legacy",
+  "week": "2026-W52"
+ },
  "2f4183b5172bb27660c624271404421f": {
   "file": "environment-energy",
   "kind": "legacy",
@@ -128,6 +138,16 @@
   "file": "environment-energy",
   "kind": "legacy",
   "week": "2026-W25"
+ },
+ "39c10dfde77434be1731d7e16a131b8a": {
+  "file": "trending-news",
+  "kind": "legacy",
+  "week": "2026-W52"
+ },
+ "3d546b73ad9c1814176bfc2cb500de63": {
+  "file": "ai-school",
+  "kind": "legacy",
+  "week": "2026-W52"
  },
  "3e75e53d6903377490d9de5cc9d6f18c": {
   "file": "trending-news",
@@ -219,6 +239,11 @@
   "kind": "legacy",
   "week": "2026-W31"
  },
+ "5ea3a1f866e8319a7ea5972213b4a4ed": {
+  "file": "geopolitics",
+  "kind": "legacy",
+  "week": "2026-W52"
+ },
  "64a76e17916a9301c637acecc72d43b5": {
   "file": "environment-energy",
   "kind": "legacy",
@@ -228,6 +253,11 @@
   "file": "health-medical",
   "kind": "legacy",
   "week": "2026-W31"
+ },
+ "6731c14766bc3c8fcd660605aa11e819": {
+  "file": "health-medical",
+  "kind": "legacy",
+  "week": "2026-W52"
  },
  "680af05b686d99149988a4a1507088ad": {
   "file": "health-medical",
@@ -388,6 +418,11 @@
   "file": "globe-tech",
   "kind": "legacy",
   "week": "2026-W24"
+ },
+ "cd80003e7cea9dae873f40dc65756b05": {
+  "file": "tech-industry",
+  "kind": "legacy",
+  "week": "2026-W52"
  },
  "cea80fcd9c7e26cea012e6fbe4184eb4": {
   "file": "tech-industry",

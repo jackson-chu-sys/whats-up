@@ -7,13 +7,18 @@ import json
 import os
 import subprocess
 import sys
+import time
 import urllib.parse
 
 PROXY = "http://192.168.1.210:7892"
 DEST = os.path.join("/mnt/projects/whats-up", "assets/images", sys.argv[1] if len(sys.argv) > 1 else "????")
 
 WANT = [
+    ("trending-news.jpg", ["newspapers stack", "smartphone social media", "news headlines press"]),
+    ("finance-markets.jpg", ["stock exchange trading floor", "financial district skyline", "stock market screens"]),
     ("geopolitics.jpg", ["G20 summit leaders", "diplomats meeting flags", "UN Security Council meeting"]),
+    ("ai-school.jpg", ["industrial robot arm", "semiconductor wafer", "data center servers"]),
+    ("tech-industry.jpg", ["cleanroom semiconductor", "server rack data center", "software developers computers"]),
     ("environment-energy.jpg", ["wind turbines field", "offshore wind farm", "solar panels wind turbines"]),
     ("health-medical.jpg", ["medical laboratory research", "scientists laboratory pipette", "hospital research lab"]),
 ]
@@ -30,7 +35,16 @@ def api(query):
         "gsrlimit": "8", "prop": "imageinfo",
         "iiprop": "url|size|mime|extmetadata", "iiurlwidth": "800",
     }
-    return curl_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params))
+    url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
+    for attempt in range(3):
+        try:
+            d = curl_json(url)
+            if d:
+                return d
+        except Exception:
+            pass
+        time.sleep(5)
+    return None
 
 def try_dl(res, dest):
     ii = (res.get("imageinfo") or [{}])[0]
